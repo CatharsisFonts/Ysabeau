@@ -1,5 +1,5 @@
 {
-.appVersion = "3529";
+.appVersion = "3536";
 .formatVersion = 3;
 DisplayStrings = (
 "[naʊ wɪð ˌtʰaɪni ˈkʰæps]:
@@ -48,46 +48,11 @@ kƙʞɬɮɭɫʪʫɱɰᵯɯɲɳᵰŋɵɔøœɸ
 ǂǀǁǃ̇ʰʲˡⁿʷⁿᵝθꜜꜛ.!¡*‖‿₍₎ˠ˳˥˩˦˨˧˭ˬ˞|
 ̴̘̙̜̝̞̟̠̤̥̩̪̬̰̲̹̺̻̼͇͈͉̈̀́̋̂̌̆̊̃̄̅̋̏̽͆̆
 ˆ͍͎͊͋͌ ᷉᷇᷈᷅᷄᷆͜͢͡p̚ʼ.ˑaːˁʰˌˈ͇͔x͕ↀ",
-"ƵƶǞǟǠǡǬǭǰǴǵǸǹȐȑȒȓȞȟ
-ȦȧȨȩ/macroncomb.tilde.case ȬȭȮȯȰȱȽʺᵻ
-ⁿᵐᵑᶬᶮᶯᶰⁿ
-ḀḁḂḃḄḅḆḇḈḉḊḋḐḑḒḓḔḕḖḗḘḙḚḛḜḝḞ/fdotaccent.short ḢḣḦḧḨḩḬḭḮḯḲḳḴḵḼḽḾḿṌṍṎṏṐṑṒṓṔṕṖṗṘṙ
-ṤṥṦṧṨṩṪṫṰṱṲṳṴṵṶṷṸṹṺṻṼṽṾṿẆẇẈẉẊẋẌẍẐẑẔẕẖẘẙẚẛ/longsdotaccent.short ḎḺṈṞṮḏḻṉṟṯ
-n͜",
-"/Lcommaaccent.loclMAH/Ncommaaccent.loclMAH/lcommaaccent.loclMAH/ncommaaccent.loclMAH",
-"/Ncommaaccent.loclMAH/ncommaaccent.loclMAH/M_cedillacomb.ccmp/m_cedillacomb.ccmp/O_cedillacomb.ccmp/o_cedillacomb.ccmp/ncommaaccent.loclMAH.sc/m_cedillacomb.ccmp.sc/o_cedillacomb.ccmp.sc/O_dotaboverightcomb.ccmp",
-"HHH/Placeholder HHH/Placeholder/Placeholder/Placeholder HHH
-OOO/Placeholder OOO/Placeholder/Placeholder/Placeholder OOO
-ÁĂǍÂẬÄǞÀⱭĀÃḄƁɃČƇḒƉḌƊḎ
-ÉȨÊỆËẸÈĒƐƩẼƎƏƷƑǦƓḤꞪꞍ
-ÍǏÎÏḮỊÌƖƗĨƘḼḶḾṊṄṆƝÑŊ
-ÓǑÔỘÖȪỌÒŌṒṐƆØǾṌŒƤɊɌⱤŠṢ
-ṰṬƬṮƮɄÜỤŰŪƱŨƔƲɅẂŴẄẀⱲѴỲƳẒꞋ
-hhh/Placeholder hhh/Placeholder/Placeholder/Placeholder hhh
-ooo/Placeholder ooo/Placeholder/Placeholder/Placeholder ooo
-áăǎâậä/adieresismacron.sc ạàɑāã/b.sc/bdotbelow.sc/bhook.sc č/chook.sc/dcircumflexbelow.sc đḍ/dhook.sc ḏ/dtail.sc é/ecedilla.sc êệëẹè/eopen.sc/esh.sc ẽ/eturned.sc ə
-ʒ/a.sc/gamma-latin.sc/s.sc ǧ/ghook.sc/glottalstopsmall.sc ḥ/hhook.sc íǐîï/idieresisacute.sc ịì/iota-latin.sc ɨĩ/khook.sc/k.sc/lcircumflexbelow.sc ḷḿṋṅṇ/nhookleft.sc ñŋ
-óǒôộö/odieresis.sc/odieresismacron.sc ọòō/omacronacute.sc/omacrongrave.sc/oopen.sc øǿ/otildeacute.sc œ/phook.sc/qhooktail.sc/rtail.sc šṣ/tcircumflexbelow.sc ṭ/thook.sc ṯ/tretroflexhook.sc ʉü/udotbelow.sc űū/upsilon-latin.sc ũ
-u/vhook.sc/vturned.sc ẃŵẅẁ/whook.sc ỳƳ/yhook.sc ѵẓꞌƒ/gravecomb_macroncomb/acutecomb_macroncomb/macroncomb_gravecomb/macroncomb_acutecomb ̱ʼ",
-"/_descenderInverted-cy ӌӋ",
-"ȀǞȦǠȂⱭḀḂḄƁḆɃḈƇḐḒḊƊƉȨḜḘȄȆḖḔƐƩḚƎḞƑǴƓȞḨḦḢꞪꞍȈḮȊƖƗḬḲƘḴȽḼḾǸƝȌȪȮȰȎṒṐǬƆṌṎȬṔṖƤɊȐṘȒɌⱤṤṦṨṰṪƬƮɄṶȔṲȖṺƱṸṴƔṾƲṼɅẆẈⱲẌẊƳẐẔƵ/M_cedillacomb.ccmp/O_cedillacomb.ccmp/O_dotaboverightcomb.ccmp/Lcommaaccent.loclMAH/Ncommaaccent.loclMAH/nmod.case ʙɢʛʜɪᵻʟɴɶʀʁʏȁǟȧǡȃɒẚḁɐḃḅɓʭʘʬḇᵬḉɕꭓƈḑḓḋʤɗᵭɖʣ/dzaltone_retroflexhookcomb ʥȩḝḙȅȇḗḕɛɜɞɝɘʃḛǝɚḟʩᵮǵɣɠoʔoʕɂʡʢȟḩḧḣɧɦẖɥȉḯȋɩɨḭǰʝɟʄḳƙḵʞɬḽɮɭɫẛꞎʪʫḿɱɰᵯɯǹɲɳᵰɵȍȫȯȱȏṓṑǭɔṍṏȭṕṗɸƥᵱʠɋɤȑṙɾᵳɻȓɺᵲɽɹṥṧṩʂᵴʨṱṫʧƭᵵʈʦ/ts_retroflexhookcomb ʉṷȕṳȗṻʊṹṵṿʋⱱṽʌẇẉⱳẘʍẍẋƴẙʎẑʑẕᵶʐƶ/m_cedillacomb.ccmp/o_cedillacomb.ccmp/o_dotaboverightcomb.ccmp/b.fxmaker/h.fxmaker/k.fxmaker/l.fxmaker/thorn.fxmaker/lcommaaccent.loclMAH/ncommaaccent.loclMAH/dhook.short/fdotaccent.short/fmiddletilde.short/ghook.short/longsdotaccent.short/qhook.short/alpha_rhotichookmod-latin.ccmp/d_breveinverteddoublecomb_ezh.ccmp/t_doublebrevebelowcomb_s.ccmp ǂǀǁǃʶʱʰʲˡʳʷѫᶰᵝᵑᶬᵐᶮᶯꜜꜛᵊᵗ‖‿/periodcentered.loclELL ­ˠ˳˭ˬ˞ˤ♥/currency.lf ∙∕Ω∆⁺/descender-cy.loclBSH/gravecomb_macroncomb/acutecomb_macroncomb/macroncomb_gravecomb/macroncomb_acutecomb ̘̙̜̝̞̟̠̥̅̍̏̑/commaaccentcomb.loclMAH ̴̩̪̬̯̰̲̹̺̻̼͇͈͉͍͎͔͕̽͆͊͋͌᷉᷇᷈᷅᷄᷆͘͜͢͡/caroncomb.alt.case/dotaboverightcomb.case/gravecomb.i/ogonekcomb.isc/dotaccentcomb.macron/commaaccentcomb.loclMAH.n/ogonekcomb.osc/dotaccentcomb.acute.case/dotaccentcomb.caron.case/gravecomb.macron.case/acutecomb.macron.case/acutecomb.tilde.case/macroncomb.tilde.case ̚ˉˑːʺˀˁʹↀ",
-"",
-"/dieresiscomb.case/dieresiscomb_macroncomb.case",
-"/dieresiscomb_macroncomb.sc/udieresismacron.sc/umacrondieresis.sc",
-"̤̈/dieresiscomb.case/dieresiscomb_gravecomb.case/dieresiscomb_acutecomb.case/dieresiscomb_caroncomb.case/dieresiscomb_macroncomb.case/dieresiscomb.narrow/dieresiscomb.sc/dieresiscomb_gravecomb.sc/dieresiscomb_acutecomb.sc/dieresiscomb_caroncomb.sc/dieresiscomb_macroncomb.sc/tildecomb_dieresiscomb.case",
-"ǞȪǕǟȫǖ/adieresismacron.ss01/adieresismacron.ss03/udieresismacron.ss03/adieresismacron.sc/odieresismacron.sc/udieresismacron.sc",
 "Ƙirƙiro Ƴãwnɛ Ƴɛrʋ 
 leƴƴi meƴüŋ",
-"Лл/el-cy.loclBGR/el-cy.ss01/el-cy.ss10/el-cy.sc/el-cy.loclBGR.sc/el-cy.loclBGR.sc 
-nн/en-cy.loclBGR/en-cy.ss10/h.sc/en-cy.sc/en-cy.loclBGR.sc 
-р/er-cy.loclBGR/er-cy.ss10/er-cy.sc Ъъ
-/El-cy.loclBGR/El-cy.ss01/El-cy.ss10/iu-cy.loclBGR/iu-cy.ss10/iu-cy.sc",
 "HH/I.ss05 HH 
 H/I.ss05 F/I.ss05  M/I.ss05 N/I.ss05 MUM /I.ss05 ota /I.ss05/l.ss01/one.lf 
-HIFI MINIMUMt",
-"",
-"/I.ss05/Iacute.ss05/Ibreve.ss05/Icaron.ss05/Icircumflex.ss05/Idblgrave.ss05/Idieresis.ss05/Idieresisacute.ss05/Idotaccent.ss05/Idotbelow.ss05/Igrave.ss05/Ihookabove.ss05/Iinvertedbreve.ss05/Imacron.ss05/Iogonek.ss05/Istroke.ss05/Itilde.ss05/Itildebelow.ss05",
-"/I.loclNLD/I.loclNLD.ss05"
+HIFI MINIMUM Iota Il1 "
 );
 axes = (
 {
